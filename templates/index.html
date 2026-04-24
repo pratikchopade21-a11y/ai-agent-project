@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Agent System</title>
+</head>
+<body>
+
+    <h1>🤖 AI Agent (Tool Selector)</h1>
+
+    <form method="POST">
+        <input type="text" name="query" placeholder="Enter your request..." required>
+        <button type="submit">Run Agent</button>
+    </form>
+
+    {% if output %}
+        <h2>Response:</h2>
+        <p>{{ output }}</p>
+    {% endif %}
+
+    {% if poster %}
+        <h2>Generated Poster:</h2>
+        <img src="{{ url_for('static', filename=poster) }}" width="500">
+    {% endif %}
+
+</body>
+</html>
